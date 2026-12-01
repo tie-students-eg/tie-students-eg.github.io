@@ -1,0 +1,446 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>امتحانات محلولة للمذاكرة | دليل طلاب التكنولوجيا والتعليم الصناعي</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0c2340"><style>@font-face{font-family:Cairo;font-weight:400;src:url(cairo-400.ttf)}@font-face{font-family:Cairo;font-weight:600;src:url(cairo-600.ttf)}@font-face{font-family:Cairo;font-weight:800;src:url(cairo-800.ttf)}
+:root{--navy:#0c2340;--blue:#1d5fd1;--blue2:#e8f0fd;--gold:#e8a317;--ink:#1b2738;--mut:#5d6b7e;--bg:#f5f7fb;--line:#e1e7f0;--ok:#168a4a;--bad:#c93a3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,"Noto Sans Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px;padding-bottom:78px}
+.ic{width:22px;height:22px;flex:none}a{color:var(--blue)}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}.top .in{max-width:980px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f7c85a);color:var(--navy);display:grid;place-items:center}.logo .ic{width:26px;height:26px}
+.brand b{display:block;font-weight:800;font-size:17px;line-height:1.3}.brand span{font-size:12px;color:#b8c7de}
+.dnav{display:none;margin-inline-start:auto;gap:4px}.dnav a{color:#cfdbef;text-decoration:none;padding:8px 12px;border-radius:10px;font-size:14px;font-weight:600}.dnav a.on,.dnav a:hover{background:#ffffff1c;color:#fff}
+.tab{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+.tab a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font-size:11px;font-weight:600;padding:8px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:0;line-height:1.5}.tab a.on{color:var(--blue)}.tab a.on .ic{stroke-width:2.3}
+@media(min-width:760px){.dnav{display:flex}.tab{display:none}body{padding-bottom:0}}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,#15407a 100%);color:#fff;padding:34px 16px 62px}.hero .in{max-width:980px;margin:auto}
+.hero h1{margin:0 0 8px;font-size:28px;font-weight:800;line-height:1.5}.hero p{margin:0;color:#cfdbef;max-width:560px}
+.pill{display:inline-flex;gap:6px;align-items:center;background:#ffffff1c;border-radius:99px;padding:2px 12px;font-size:13px;margin-bottom:12px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:0;font-family:inherit;font-size:16px;cursor:pointer}.btn.g{background:#ffffff1c;color:#fff}.btn.b{background:var(--blue);color:#fff}
+main{max-width:980px;margin:auto;padding:0 16px 24px}.pull{margin-top:-38px}
+.ph{padding:26px 16px 22px;background:linear-gradient(160deg,var(--navy),#15407a);color:#fff}.ph .in{max-width:980px;margin:auto}.ph h1{margin:0;font-size:24px;font-weight:800}.ph p{margin:4px 0 0;color:#cfdbef;font-size:14px}.crumb{font-size:13px;color:#b8c7de;margin-bottom:6px}.crumb a{color:#b8c7de}
+h2{font-size:20px;font-weight:800;color:var(--navy);margin:26px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 10px #0c23400d}
+a.card{text-decoration:none;color:inherit;display:block;transition:.15s}a.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px #0c234018}
+.it{width:46px;height:46px;border-radius:13px;background:var(--blue2);color:var(--blue);display:grid;place-items:center;margin-bottom:10px}.it.gold{background:#fdf1d3;color:#a96f00}.it.gr{background:#e2f5ea;color:var(--ok)}.it.mu{background:#eef1f5;color:#8995a6}
+.card h3{margin:0 0 4px;font-size:17px;font-weight:800;color:var(--navy)}.card p{margin:0;color:var(--mut);font-size:14.5px}
+.tag{display:inline-block;background:var(--blue2);color:var(--blue);border-radius:99px;padding:0 10px;font-size:12px;font-weight:600;margin:8px 4px 0 0}.tag.s{background:#eef1f5;color:var(--mut)}.tag.ok{background:#e2f5ea;color:var(--ok)}
+.note{display:flex;gap:10px;background:#fff8e6;border:1px solid #f3dfa6;color:#6b4e00;border-radius:12px;padding:10px 14px;font-size:14px;margin:12px 0}.note .ic{width:20px;height:20px;margin-top:4px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:0 52px 14px 0}.steps li:before{content:counter(s);position:absolute;right:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.steps li b{color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#fff;border-radius:14px;padding:12px;text-align:center;border:1px solid var(--line)}.stat b{display:block;font-size:22px;color:var(--blue);font-weight:800;line-height:1.4}.stat span{font-size:12.5px;color:var(--mut)}
+.q h3{font-size:16px}.qn{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--navy);color:#fff;font-size:14px;margin-inline-end:8px}
+.opt{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer;background:#fff}.opt:hover{border-color:#9db8ea}.opt input{accent-color:var(--blue);width:18px;height:18px}
+.opt.ok{border-color:var(--ok);background:#e9f8ef}.opt.no{border-color:var(--bad);background:#fdeded}
+.bar{height:8px;background:#dde5f2;border-radius:9px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;width:0;background:var(--blue);transition:.2s}
+.res{display:none;text-align:center}.res b{font-size:34px;color:var(--blue);display:block;line-height:1.3}
+table.st{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.st th{text-align:right;color:var(--mut);font-weight:600;font-size:12.5px;border-bottom:1px solid var(--line);padding:4px 6px}.st td{padding:5px 6px;border-bottom:1px solid #f0f3f8;vertical-align:top}.sy{font-weight:800;color:var(--blue);white-space:nowrap;text-align:right;font-family:'Times New Roman',serif;font-size:16px}.un{color:var(--mut);white-space:nowrap}
+.fm{background:var(--blue2);border-radius:12px;padding:12px 14px;font-family:'Times New Roman',serif;font-size:21px;color:var(--navy);overflow-x:auto;font-style:italic}.fm .ar{font-style:normal;font-family:Cairo,sans-serif;font-size:17px;text-align:right}.fm .lt{text-align:left}.fm div+div{margin-top:6px}.fn{font-weight:800;color:var(--navy);margin-bottom:8px;font-size:14.5px}.fcard{margin-bottom:12px}
+.tag.ap{background:#fdf1d3;color:#a96f00;margin:0 8px 0 0}
+form .fl{display:block;font-weight:700;color:var(--navy);margin-bottom:14px;font-size:15px}form input,form select,form textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:16px;background:#fff;color:var(--ink)}form input[type=file]{margin-bottom:6px}
+footer{background:var(--navy);color:#b8c7de;text-align:center;padding:22px 16px 30px;font-size:13.5px}footer a{color:#fff}
+</style></head><body>
+<div class="top"><div class="in"><div class="logo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="brand"><b>دليل طلاب التكنولوجيا والتعليم الصناعي</b><span>مواد · امتحانات · وظائف · مشاريع تخرج</span></div><nav class="dnav"><a href="index.html" class="">الرئيسية</a><a href="division-power.html" class="">الشعبة</a><a href="practice.html" class="">تدريب</a><a href="exams-solved.html" class="on">محلولة</a><a href="jobs.html" class="">وظائف</a><a href="programs.html" class="">برامج</a><a href="graduation.html" class="">التخرج</a><a href="upload.html" class="">ارفع امتحان</a><a href="feedback.html" class="">ملاحظات</a></nav></div></div>
+<div class="ph"><div class="in"><div class="crumb"><a href="index.html">الرئيسية</a> / امتحانات محلولة</div><h1>امتحانات محلولة للمذاكرة</h1><p>معالجات · آلات كهربائية صغيرة · وقاية وحماية · PLC · ملخص قوانين</p></div></div><main style="padding-top:16px"><div class="note"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>تنبيه مهم:</b> هذه الحلول <b>غير رسمية</b>، محلولة للمذاكرة والمراجعة فقط. راجع دائمًا مع مدرس المادة قبل الاعتماد على أي إجابة. الأسئلة نُقلت من أوراق امتحانات سابقة بدون أي علامات طلابية، والحلول من إعدادنا بعد مراجعة قواعد كل موضوع. كل امتحان موسوم بسنته، وتصنيف اللائحة (قديم/جديد) سيُضاف فور تحديده؛ حتى ذلك الحين كل الامتحانات موسومة "اللائحة: غير محددة".</div></div>
+
+<h2 id="s1">أولاً: امتحانات المعالجات الرسمية (جامعة سوهاج) - محلولة</h2>
+
+<div class="card" style="margin-bottom:14px">
+<h3>امتحان يونيو 2025 - معالجات ومتحكمات دقيقة</h3>
+<span class="tag">الفرقة الثالثة - برنامج السكة الحديد</span><span class="tag s">الفصل الدراسي الأول</span><span class="tag s">ساعتان</span><span class="tag s">35 درجة</span><span class="tag ap">اللائحة: غير محددة</span>
+<table class="st" style="margin-top:10px">
+<tr><th style="width:36px">س</th><th>السؤال (مختصرًا)</th><th style="width:40%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>السجل المستخدم في 8085 لتخزين عناوين البيانات أثناء تنفيذ الأوامر</td><td><b>Stack Pointer</b> (الأقرب من الاختيارات، مع ملاحظة أن عنوان البيانات عادة يكون في زوج المسجلات HL)</td></tr>
+<tr><td>2</td><td>ذاكرة سعتها 128 ميجابايت تحتاج كم خط عناوين؟</td><td><b>27 خطًا</b> لأن 2<sup>27</sup> = 128M</td></tr>
+<tr><td>3</td><td>إشارة MEMR من المعالج إلى الذاكرة تسير على مسار:</td><td><b>مسار التحكم</b></td></tr>
+<tr><td>4</td><td>عدد خطوط العناوين في المعالج 8085</td><td><b>16 خطًا</b> (لذا يعنون 64 كيلوبايت)</td></tr>
+<tr><td>5</td><td>أقصى حجم ذاكرة يتعامل معه 8085</td><td><b>64 كيلوبايت</b></td></tr>
+<tr><td>6</td><td>التعليمة التي تحمل القيمة 05H مباشرة في السجل C</td><td><b>MVI C, 05H</b></td></tr>
+<tr><td>7</td><td>حجم ناقل البيانات (Data Bus) في المعالج Z80</td><td><b>8 بت</b></td></tr>
+<tr><td>8</td><td>التعليمات التي تدعم العمل مع السجلين IX و IY في Z80</td><td><b>تعليمات الفهرسة</b></td></tr>
+<tr><td>9</td><td>سجل ذو غرض خاص في Z80</td><td><b>السجل A</b> (التراكم)</td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>امتحان يناير 2025 - تطبيقات المعالجات الدقيقة</h3>
+<span class="tag">الفرقة الرابعة - شعبة إلكترونيات</span><span class="tag s">الفصل الدراسي الأول</span><span class="tag s">3 ساعات</span><span class="tag s">40 درجة</span><span class="tag ap">اللائحة: غير محددة</span>
+<table class="st" style="margin-top:10px">
+<tr><th style="width:36px">س</th><th>السؤال (مختصرًا)</th><th style="width:40%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>دور خطوط التحكم في ناقل المعالج</td><td><b>التحكم في تدفق البيانات</b></td></tr>
+<tr><td>2</td><td>حجم الذاكرة القابلة للعنونة في المعالج 8086</td><td><b>1 ميجابايت</b> (20 خط عناوين)</td></tr>
+<tr><td>3</td><td>عدد المدخلات الأساسية لدائرة المجمع الكامل</td><td><b>3 مدخلات</b> (A وB وCin)</td></tr>
+<tr><td>4</td><td>البوابات المستخدمة لبناء دائرة المجمع الكامل</td><td><b>XOR وAND وOR</b></td></tr>
+<tr><td>5</td><td>الفرق الرئيسي بين نصف المجمع والمجمع الكامل</td><td><b>نصف المجمع يعالج مدخلين فقط، والكامل يعالج ثلاثة تشمل حمل الدخال</b></td></tr>
+<tr><td>6</td><td>الهدف من فصل خطوط البيانات عن العناوين</td><td><b>تسريع نقل البيانات ومعالجة العناوين بشكل متزامن</b></td></tr>
+<tr><td>7</td><td>عند فصل العناوين عن البيانات يتحقق:</td><td><b>تسريع دورة التعليمات وتقليل التأخير</b></td></tr>
+<tr><td>8</td><td>وظيفة البوابة ثلاثية الحالة</td><td><b>السماح بمرور البيانات فقط عندما تكون البوابة في حالة تمكين (وإلا حالة مقاومة عالية)</b></td></tr>
+<tr><td>9</td><td>تأثير البوابة ثلاثية الحالة في الدوائر متعددة الأجهزة</td><td><b>تمكين توصيل عدة أجهزة على نفس الناقل مع عزل كل جهاز عن الآخر</b></td></tr>
+<tr><td>10</td><td>الذي يحدد الحالة الفعالة للبوابة ثلاثية الحالة</td><td><b>إشارات التحكم / التمكين (Enable)</b></td></tr>
+<tr><td>11</td><td>الغرض الأساسي من الشريحة 74245</td><td><b>نقل البيانات بين ناقلين مع القدرة على تحديد الاتجاه (ثنائية الاتجاه)</b></td></tr>
+<tr><td>12</td><td>الوظيفة الرئيسية للشريحة 74244</td><td><b>نقل البيانات بين ناقلين أحادي الاتجاه بمنطق ثلاثي الحالة (Buffer)</b></td></tr>
+<tr><td>13</td><td>تأثير وضع ثلاثي الحالة في 74244</td><td><b>يسمح بمرور البيانات دون التأثير على النواقل الأخرى (عزل الأجهزة غير النشطة)</b></td></tr>
+<tr><td>14</td><td>كيف تؤثر إشارات التحكم في مسارات المعالج أثناء المواجهة؟</td><td><b>تتحكم في اتجاه البيانات من المعالج إلى الذاكرة أو العكس</b></td></tr>
+<tr><td>15</td><td>المسار المتأثر مباشرة أثناء مواجهة المعالج مع وحدات الإدخال والإخراج</td><td><b>مسار البيانات</b></td></tr>
+<tr><td>16</td><td>كيف يؤثر مسار التحكم في نقل البيانات بين الذاكرة ووحدات I/O؟</td><td><b>يحدد نوع العملية (قراءة أو كتابة) عبر إشارات التحكم</b></td></tr>
+<tr><td>17</td><td colspan="2">السؤال 17 مقطوع في صورة الورقة الأصلية، لم نضفه حتى لا نخمّن.</td></tr>
+</table>
+</div>
+<div class="card" style="margin-bottom:14px">
+<h3>بنك أسئلة صح/خطأ المتكرر - امتحانات يناير 2023 ويناير 2024 ويوليو 2024</h3>
+<span class="tag">يناير 2023 - رابعة قوى وآلات (ترم أول)</span><span class="tag">يوليو 2024 - ثالثة إلكترونيات (ترم ثاني)</span><span class="tag">يناير 2024 - ثالثة إلكترونيات (ترم ثاني)</span><span class="tag ap">اللائحة: غير محددة</span>
+<p style="color:var(--mut);font-size:14px;margin:8px 0 0">الثلاث أوراق تستخدم تقريبًا نفس بنك أسئلة الصح والخطأ، لذلك جمعناها هنا مع التصحيح والسبب. العبارات المكتوبة بخط غير واضح في الأصل لم تُضف.</p>
+<table class="st" style="margin-top:10px">
+<tr><th>العبارة</th><th style="width:70px">الحكم</th><th style="width:38%">السبب</th></tr>
+<tr><td>ذاكرة 256 ميجابايت تحتاج إلى 28 خط عناوين</td><td><b style="color:var(--ok)">صح</b></td><td>2<sup>28</sup> = 256M</td></tr>
+<tr><td>ذاكرة 256 كيلوبايت تحتاج إلى 18 خط عناوين</td><td><b style="color:var(--ok)">صح</b></td><td>2<sup>18</sup> = 256K</td></tr>
+<tr><td>الإشارة على مسار العناوين تخرج من المعالج إلى الأجهزة وإليه (ثنائية الاتجاه)</td><td><b style="color:var(--bad)">خطأ</b></td><td>مسار العناوين أحادي الاتجاه: خارج من المعالج فقط</td></tr>
+<tr><td>عداد البرنامج PC من المسجلات ذات الأغراض العامة</td><td><b style="color:var(--bad)">خطأ</b></td><td>PC سجل ذو غرض خاص (يحمل عنوان التعليمة التالية)</td></tr>
+<tr><td>الأمر JP PE يمثل قفزًا مشروطًا يعتمد على علم الزوجية P</td><td><b style="color:var(--ok)">صح</b></td><td>PE = Parity Even: يقفز عندما P=1</td></tr>
+<tr><td>معالج له 34 خط عناوين يستطيع عنونة 16 جيجابايت</td><td><b style="color:var(--ok)">صح</b></td><td>2<sup>34</sup> = 16G</td></tr>
+<tr><td>التراكم يعتبر معالجًا صغيرًا تعتمد عليه أوامر الانتقال</td><td><b style="color:var(--bad)">خطأ</b></td><td>أوامر الانتقال المشروط تعتمد على أعلام مسجل الحالة وليس على التراكم مباشرة</td></tr>
+<tr><td>لغة الآلة موحدة بين جميع المعالجات</td><td><b style="color:var(--bad)">خطأ</b></td><td>لكل معالج مجموعة تعليماته ولغة الآلة الخاصة به</td></tr>
+<tr><td>المكدس لا يهتم بترتيب تخزين البيانات</td><td><b style="color:var(--bad)">خطأ</b></td><td>المكدس يعمل بنظام LIFO: آخر ما يدخل أول ما يخرج</td></tr>
+<tr><td>المزج الزمني (Multiplexing) يستخدم لتقليل عدد أطراف الشريحة</td><td><b style="color:var(--ok)">صح</b></td><td>مثال: في 8085 الخطوط AD0-AD7 تحمل العنوان ثم البيانات على نفس الأطراف</td></tr>
+<tr><td>أعلام المعالج تتأثر بأوامر الانتقال (القفز)</td><td><b style="color:var(--bad)">خطأ</b></td><td>أوامر القفز تقرأ الأعلام ولا تغيرها</td></tr>
+<tr><td>عدد بتات PC يساوي عدد خطوط مسار البيانات</td><td><b style="color:var(--bad)">خطأ</b></td><td>يساوي عدد خطوط مسار العناوين (16 بت في 8085 وZ80)</td></tr>
+<tr><td>السجل L في 8085 يحمل البايت الأعلى من العنوان</td><td><b style="color:var(--bad)">خطأ</b></td><td>H يحمل البايت الأعلى وL يحمل الأدنى</td></tr>
+<tr><td>إشارة القراءة MEMR توجد على مسار البيانات</td><td><b style="color:var(--bad)">خطأ</b></td><td>إشارات القراءة والكتابة على مسار التحكم</td></tr>
+<tr><td>الأمر INC (IY+d) يؤثر على جميع أعلام مسجل الحالة</td><td><b style="color:var(--bad)">خطأ</b></td><td>أوامر INC/DEC لا تؤثر على علم الحمل CY</td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>أسئلة الاختيار المتكررة في نفس الامتحانات</h3>
+<table class="st" style="margin-top:6px">
+<tr><th>السؤال</th><th style="width:40%">الإجابة الصحيحة</th></tr>
+<tr><td>الأعلام التي يؤثر عليها الأمر DEC IY في Z80</td><td><b>Z وS وP وHC</b> (ولا يؤثر على CY)</td></tr>
+<tr><td>ذاكرة 128 ميجابايت تحتاج كم خط عناوين؟</td><td><b>27 خطًا</b></td></tr>
+<tr><td>ذاكرة 4 ميجابايت تحتاج كم خط عناوين؟</td><td><b>22 خطًا</b> (2<sup>22</sup> = 4M)</td></tr>
+<tr><td>عدد خطوط البيانات في المعالج 8085</td><td><b>8 خطوط</b></td></tr>
+<tr><td>إشارة MEMR توجد على أي مسار؟</td><td><b>مسار التحكم</b></td></tr>
+</table>
+<p style="color:var(--mut);font-size:14px;margin:10px 0 0">ملاحظة: باقي أسئلة الاختيار في هذه الأوراق مرتبطة بأشكال مرسومة (شكل 1 وشكل 2) غير متوفرة بوضوح في الصور، فلم ننشرها حتى لا نخمّن.</p>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>جزء امتحان عن تنظيم الذاكرة والبلوكات (غير مؤرخ)</h3>
+<span class="tag s">معالجات - ذاكرة 128KB مقسمة إلى 8 بلوكات، كل بلوك شريحتان 8KB</span><span class="tag ap">اللائحة: غير محددة</span>
+<p style="margin:8px 0 4px"><b>الحل المرجعي للتقسيمة:</b> كل بلوك 16KB (شريحتان × 8KB). منتخب البلوكات يحتاج 3 خطوط (2<sup>3</sup>=8 بلوكات). عناوين البلوكات: الأول 00000-03FFF، الثاني 04000-07FFF، ... السادس 14000-17FFF، السابع 18000-1BFFF، الثامن 1C000-1FFFF. داخل كل بلوك: الشريحة الأولى أول 8KB والثانية ثاني 8KB.</p>
+<table class="st">
+<tr><th>العبارة</th><th style="width:70px">الحكم</th><th style="width:38%">السبب</th></tr>
+<tr><td>مجمع 4 بت يمكن عمله من 6 مجمعات كاملة</td><td><b style="color:var(--bad)">خطأ</b></td><td>يكفي 4 مجمعات كاملة (مجمع لكل بت)</td></tr>
+<tr><td>المعالج 8085 لا يستخدم المزج الزمني</td><td><b style="color:var(--bad)">خطأ</b></td><td>يستخدمه في الخطوط AD0-AD7</td></tr>
+<tr><td>كل بلوك يحتوي على 16 كيلوبايت</td><td><b style="color:var(--ok)">صح</b></td><td>شريحتان × 8KB</td></tr>
+<tr><td>منتخب البلوكات له 4 خطوط عناوين</td><td><b style="color:var(--bad)">خطأ</b></td><td>3 خطوط تكفي لاختيار 8 بلوكات</td></tr>
+<tr><td>آخر بايت في البلوك الثاني هو 7FFF</td><td><b style="color:var(--ok)">صح</b></td><td>البلوك الثاني: 4000-7FFF</td></tr>
+<tr><td>آخر بايت في الشريحة الأولى من البلوك السادس هو 16FFF</td><td><b style="color:var(--bad)">خطأ</b></td><td>الشريحة الأولى: 14000-15FFF، فالآخر هو 15FFF</td></tr>
+<tr><td>أول بايت في الشريحة الثانية من البلوك السابع هو 1A001</td><td><b style="color:var(--bad)">خطأ</b></td><td>يبدأ من 1A000 وليس 1A001</td></tr>
+<tr><td>آخر بايت في الشريحة الأولى من البلوك الثامن هو 1DFFF</td><td><b style="color:var(--ok)">صح</b></td><td>الشريحة الأولى: 1C000-1DFFF</td></tr>
+<tr><td>كل شريحة ذاكرة لها 13 خط عناوين</td><td><b style="color:var(--ok)">صح</b></td><td>2<sup>13</sup> = 8KB</td></tr>
+<tr><td>الشريحة 74244 تستخدم لعزل مسار العناوين فقط</td><td><b style="color:var(--ok)">صح</b></td><td>74244 Buffer أحادي الاتجاه يناسب مسار العناوين الأحادي</td></tr>
+<tr><td>الشريحة 74245 تستخدم لفصل مسار العناوين في 8085</td><td><b style="color:var(--bad)">خطأ</b></td><td>74245 ثنائية الاتجاه وتستخدم لمسار البيانات</td></tr>
+<tr><td colspan="3" style="color:var(--mut)">عبارة واحدة غير مقروءة في الأصل لم تُضف. أسئلة الاختيار: عدد الشرائح للبلوك يحدده <b>حجم البيانات المطلوب تخزينها في البلوك</b>؛ والسبب الأساسي لتكوين البلوك من شرائح هو <b>تحقيق التوازي في نقل البيانات (اتساع الناقل)</b>؛ ودائرة البوابة ثنائية المنطق تتكون من <b>أربعة ترانزستورات</b> (بوابة CMOS ثنائية الدخل).</td></tr>
+</table>
+</div>
+<h2 id="s2">ثانيًا: امتحانا Z80 (اختيار من متعدد + صح وخطأ) - محلولة</h2>
+
+<div class="card" style="margin-bottom:14px">
+<h3>الامتحان الأول - شكل (1): برنامج جمع خمسة بايتات بمسجل الفهرسة</h3>
+<span class="tag s">Z80 / 8085</span><span class="tag ap">اللائحة: غير محددة</span><span class="tag s">السنة: غير مؤرخة</span>
+<p style="margin:8px 0 4px"><b>شكل (1) - البرنامج المطلوب تحليله:</b></p>
+<table class="st">
+<tr><th>العنوان</th><th>الأمر</th><th>الشرح</th></tr>
+<tr><td>E000-E001</td><td dir="ltr">LD A, 00</td><td>تصفير التراكم</td></tr>
+<tr><td>E002-E005</td><td dir="ltr">LD IX, E100</td><td>وضع العنوان E100 في مسجل الفهرسة IX</td></tr>
+<tr><td>E006-E008</td><td dir="ltr">LD A, (IX+0)</td><td>قراءة البايت الأول (E100) في التراكم</td></tr>
+<tr><td>E009-E00B</td><td dir="ltr">ADD A, (IX+1)</td><td>جمع محتوى E101</td></tr>
+<tr><td>E00C-E00E</td><td dir="ltr">ADD A, (IX+2)</td><td>جمع محتوى E102</td></tr>
+<tr><td>E00F-E011</td><td dir="ltr">ADD A, (IX+3)</td><td>جمع محتوى E103</td></tr>
+<tr><td>E012-E014</td><td dir="ltr">ADD A, (IX+4)</td><td>جمع محتوى E104</td></tr>
+<tr><td>E015-E017</td><td dir="ltr">LD (E100), A</td><td>تخزين الناتج في E100</td></tr>
+</table>
+<table class="st" style="margin-top:10px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:38%">الإجابة الصحيحة</th></tr>
+<tr><td>10</td><td>عدد السجلات العامة في Z80</td><td><b>6 سجلات</b> (B,C,D,E,H,L) - وبعض المراجع تضيف A وF فيصبحوا 8</td></tr>
+<tr><td>11</td><td>أمر يقفز عندما يكون علم الصفر Z مضبوطًا</td><td><b>JP Z</b></td></tr>
+<tr><td>12</td><td>وظيفة الأمر الأول في شكل (1)</td><td><b>وضع صفر في التراكم</b></td></tr>
+<tr><td>13</td><td>وظيفة الأمر الثاني</td><td><b>وضع العنوان E100 في مسجل الفهرسة</b></td></tr>
+<tr><td>14</td><td>وظيفة الأمر الثالث</td><td><b>نقل محتوى الموقع المشار إليه بمسجل الفهرسة إلى التراكم</b></td></tr>
+<tr><td>15</td><td>وظيفة الأمر الرابع</td><td><b>جمع محتويات العنوان E101 على التراكم</b></td></tr>
+<tr><td>16</td><td>محتوى البايت في العنوان E008</td><td><b>00000000</b> (بايت الإزاحة 0 لأمر LD A,(IX+0))</td></tr>
+<tr><td>17</td><td>محتوى البايت في العنوان E013</td><td>بالترميز الصحيح للأمر ADD A,(IX+d) يكون الموقع E013 هو <b>شفرة العملية 86h = 10000110</b>، وهي غير موجودة بين الاختيارات؛ المقصود غالبًا بايت الإزاحة <b>00000100</b> (في E014). سؤال فيه لبس، راجع مدرس المادة.</td></tr>
+<tr><td>18</td><td>ليس من المهام الرئيسية للمعالج الدقيق</td><td><b>أن يتقبل البرمجة بأكثر من لغة</b></td></tr>
+<tr><td>19</td><td>الأعلام المتأثرة بالأمر AND (IX+d)</td><td><b>Z وS وP</b></td></tr>
+<tr><td>20</td><td>نتيجة تنفيذ الأمر OUT (C), B</td><td><b>محتويات B تُرسل إلى بوابة الإخراج التي عنوانها موجود في C</b></td></tr>
+<tr><td>21</td><td>مثال على زوج مسجلات في Z80</td><td><b>DE</b></td></tr>
+<tr><td>22</td><td>عدد البيانات التي يجمعها برنامج شكل (1)</td><td><b>خمسة</b></td></tr>
+<tr><td>23</td><td>العنوان الذي تُخزن فيه النتيجة</td><td><b>E100</b></td></tr>
+<tr><td>24</td><td>معنى الأمر SUB A, C</td><td><b>طرح محتويات C من التراكم مع تحديث الأعلام</b></td></tr>
+<tr><td>25</td><td>معنى الأمر AND A, B</td><td><b>عملية AND منطقية بين A وB والناتج في A</b></td></tr>
+</table>
+<p style="margin:10px 0 4px"><b>صح / خطأ (البنود 13-20 من الورقة، البنود 1-12 غير متوفرة في الصور):</b></p>
+<table class="st">
+<tr><th>العبارة</th><th style="width:70px">الحكم</th><th style="width:38%">السبب</th></tr>
+<tr><td>الشريحة 74374 تستخدم لفصل مسار البيانات</td><td><b style="color:var(--bad)">خطأ</b></td><td>74374 مزلاج (Latch) أحادي الاتجاه؛ مسار البيانات ثنائي الاتجاه فيحتاج 74245</td></tr>
+<tr><td>عند تنفيذ STA E100 تكون الإشارة MEMW فعالة</td><td><b style="color:var(--ok)">صح</b></td><td>كتابة في الذاكرة</td></tr>
+<tr><td>الطرف S5 من أطراف إشارات الحالة في 8085</td><td><b style="color:var(--bad)">خطأ</b></td><td>إشارات الحالة هي S0 وS1 فقط</td></tr>
+<tr><td>الأمران IN وOUT موجودان في Z80 و8085 وMC6800</td><td><b style="color:var(--bad)">خطأ</b></td><td>MC6800 يستخدم المواجهة بالذاكرة (Memory-mapped I/O) وليس له IN/OUT</td></tr>
+<tr><td>عند تنفيذ MOV M, A تكون الإشارة MEMW فعالة</td><td><b style="color:var(--ok)">صح</b></td><td>كتابة في الذاكرة</td></tr>
+<tr><td>عند تنفيذ IN 00 تكون الإشارة IOR فعالة في 8085 وZ80</td><td><b style="color:var(--ok)">صح</b></td><td>قراءة من منفذ إدخال</td></tr>
+<tr><td>عند تنفيذ OUT 00 تكون الإشارة IOW فعالة</td><td><b style="color:var(--ok)">صح</b></td><td>كتابة في منفذ إخراج</td></tr>
+<tr><td>الإشارة ALE تضع مسار العناوين في حالة مقاومة عالية</td><td><b style="color:var(--bad)">خطأ</b></td><td>ALE يخزن (يمزلج) الجزء الأدنى من العنوان ولا يعزل المسار</td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>الامتحان الثاني - شكل (1): برنامج اختبار الإشارة، وشكل (2): جمع عددين 16 بت</h3>
+<span class="tag s">Z80 / 8085</span><span class="tag ap">اللائحة: غير محددة</span><span class="tag s">السنة: غير مؤرخة</span>
+<p style="margin:8px 0 4px"><b>شكل (1):</b></p>
+<table class="st">
+<tr><th>العنوان</th><th>الأمر</th><th>الشرح</th></tr>
+<tr><td>E000-E002</td><td dir="ltr">LXI H, E100</td><td>العنوان E100 في الزوج HL</td></tr>
+<tr><td>E003-E004</td><td dir="ltr">MVI A, 00</td><td>تصفير التراكم</td></tr>
+<tr><td>E005</td><td dir="ltr">ADD M</td><td>جمع محتوى (HL) - الناتج = محتوى E100 ويُحدَّث علم Z</td></tr>
+<tr><td>E006-E008</td><td dir="ltr">JNZ E00E</td><td>إذا لم يكن صفرًا اذهب إلى E00E</td></tr>
+<tr><td>E009-E00A</td><td dir="ltr">MVI B, 01</td><td>الحالة الأولى: B=1</td></tr>
+<tr><td>E00B-E00D</td><td dir="ltr">JMP E000</td><td>إعادة من جديد</td></tr>
+<tr><td>E00E-E010</td><td dir="ltr">JP E016</td><td>إذا كانت الإشارة موجبة اذهب إلى E016</td></tr>
+<tr><td>E011-E012</td><td dir="ltr">MVI B, 02</td><td>الحالة الثانية (سالب): B=2</td></tr>
+<tr><td>E013-E015</td><td dir="ltr">JMP E000</td><td>إعادة</td></tr>
+<tr><td>E016-E017</td><td dir="ltr">MVI B, 04</td><td>الحالة الثالثة (موجب): B=4</td></tr>
+<tr><td>E018-E01A</td><td dir="ltr">JMP E000</td><td>إعادة</td></tr>
+</table>
+<p style="margin:10px 0 4px"><b>شكل (2) - جمع عددين كل منهما 16 بت (الأول في BC والثاني في DE والناتج 3 بايتات في E100-E102):</b></p>
+<table class="st">
+<tr><th>الأمر</th><th>الشرح</th></tr>
+<tr><td dir="ltr">MOV A, C</td><td>البايت الأدنى من العدد الأول</td></tr>
+<tr><td dir="ltr">ADD E</td><td>+ البايت الأدنى من الثاني</td></tr>
+<tr><td dir="ltr">STA E100</td><td>تخزين البايت الأول من الناتج</td></tr>
+<tr><td dir="ltr">MOV A, B</td><td>البايت الأعلى من الأول</td></tr>
+<tr><td dir="ltr">ADC D</td><td>+ البايت الأعلى من الثاني + الحمل</td></tr>
+<tr><td dir="ltr">STA E101</td><td>تخزين البايت الثاني</td></tr>
+<tr><td dir="ltr">MVI A, 00</td><td>تصفير A دون مس الحمل</td></tr>
+<tr><td dir="ltr">ADC A</td><td>A = الحمل النهائي (0 أو 1)</td></tr>
+<tr><td dir="ltr">STA E102</td><td>تخزين البايت الثالث (الحمل)</td></tr>
+</table>
+<table class="st" style="margin-top:10px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:38%">الإجابة الصحيحة</th></tr>
+<tr><td>14</td><td>عدد العناوين اللازمة لهذا البرنامج مقارنة بكتابته بلغة 8085</td><td><b>متساوٍ</b> (نفس التعليمات تقريبًا)</td></tr>
+<tr><td>15</td><td>ليس من المهام الرئيسية للمعالج الدقيق</td><td><b>أن يتقبل البرمجة بأكثر من لغة</b></td></tr>
+<tr><td>16</td><td>الأعلام المتأثرة بالأمر OR (IY+d)</td><td><b>Z وS وP</b></td></tr>
+<tr><td>17</td><td>نتيجة الأمر OUT (C), B</td><td><b>محتويات B تذهب لبوابة عنوانها في C</b></td></tr>
+<tr><td>18</td><td>وظيفة برنامج شكل (2)</td><td><b>جمع عددين كل منهما 16 بت</b></td></tr>
+<tr><td>19</td><td>إذا بدأ برنامج شكل (2) من العنوان EBC0 فما آخر عنوان؟</td><td><b>EBCF</b> (البرنامج 16 بايت: 9 أوامر بإجمالي 16 عنوانًا)</td></tr>
+<tr><td>20</td><td>محتوى التراكم بعد نهاية التنفيذ</td><td><b>0 أو 1</b> (قيمة الحمل النهائي)</td></tr>
+<tr><td>21</td><td>الناتج النهائي يُخزن في</td><td><b>E100 وE101 وE102 (جميع ما سبق)</b></td></tr>
+<tr><td>22</td><td>عدد الأوامر اللازمة لجمع عددين كل منهما 24 بت بنفس الأسلوب</td><td><b>12 أمرًا</b> (9 + 3 لكل بايت إضافي)</td></tr>
+<tr><td>23</td><td>عدد عناوين الذاكرة لبرنامج جمع 24 بت</td><td><b>21 عنوانًا</b> (16 + 5)</td></tr>
+<tr><td>24</td><td>زوج مسجلات في المعالج</td><td><b>BC أو DE</b> (الاختياران صحيحان - سؤال فيه أكثر من إجابة، راجع مدرس المادة)</td></tr>
+<tr><td>25</td><td>شفرة الآلة للأمر MVI L, Data</td><td><b>2Exx</b></td></tr>
+</table>
+</div>
+<h2 id="s3">ثالثًا: الآلات الكهربائية الصغيرة - أسئلة اختيار محلولة</h2>
+
+<div class="card" style="margin-bottom:14px">
+<h3>المحركات أحادية الوجه</h3><span class="tag ap">اللائحة: غير محددة</span><span class="tag s">السنة: غير مؤرخة</span>
+<table class="st" style="margin-top:8px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:42%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>الملف المساعد (ملف بدء الحركة) يوجد في:</td><td><b>العضو الثابت</b></td></tr>
+<tr><td>2</td><td>المحركات أحادية الوجه تحتاج إلى:</td><td><b>وسيلة مساعدة لبدء الحركة</b> (لأن ملفًا واحدًا لا ينتج مجالًا دوارًا)</td></tr>
+<tr><td>3</td><td>بعد بدء الدوران يستمر المحرك في العمل بفضل:</td><td><b>الملف الرئيسي (ملف التشغيل)</b></td></tr>
+<tr><td>4</td><td>عند بدء الحركة يسحب المحرك:</td><td><b>تيارًا كبيرًا</b></td></tr>
+<tr><td>5</td><td>لعكس اتجاه الدوران:</td><td><b>عكس أطراف أحد الملفين (المساعد أو الرئيسي) - والأشيع: الملف المساعد</b></td></tr>
+<tr><td>6</td><td>مكثف بدء الحركة يوصل:</td><td><b>على التوالي مع الملف المساعد</b></td></tr>
+<tr><td>7</td><td>المحرك ذو المكثف الدائم:</td><td><b>لا يحتوي على مفتاح طرد مركزي</b> (المكثف يظل موصولًا دائمًا)</td></tr>
+<tr><td>8</td><td>مكثف بدء الحركة في محرك ذي المكثفين يكون من النوع:</td><td><b>الإلكتروليتي (ذا السائل الكهربي)</b></td></tr>
+<tr><td>9</td><td>أي عبارة غير صحيحة عن محرك ذي الوجه المظلل؟</td><td><b>"له عزم كبير لبدء الحركة"</b> (عزم بدئه ضعيف، ولهذا يستخدم في الأحمال الصغيرة كالمراوح)</td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>محرك الخطوة (Stepper)</h3>
+<table class="st" style="margin-top:8px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:42%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>محرك الخطوة ذو الممانعة المتغيرة (VR) دواره:</td><td><b>من الحديد بأسنان بارزة (بدون مغناطيس)</b></td></tr>
+<tr><td>2</td><td>محرك الخطوة ذو الأقطاب الدائمة (PM) دواره:</td><td><b>مغناطيس دائم بأقطاب متعاكسة</b></td></tr>
+<tr><td>3</td><td>محرك VR يحتاج على الثابت إلى:</td><td><b>أكثر من مجموعتين من الملفات (ثلاث فأكثر)</b></td></tr>
+<tr><td>4</td><td>عند تغذية مجموعتين من الملفات معًا في نفس اللحظة:</td><td><b>يزداد العزم</b> (والتناوب بين مجموعة ومجموعتين يعطي نصف خطوة)</td></tr>
+<tr><td>5</td><td>الأقطاب المتجاورة على ثابت محرك PM:</td><td><b>مختلفة القطبية</b></td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>أجهزة التزامن الذاتية (Synchros)</h3>
+<table class="st" style="margin-top:8px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:42%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>الاستخدام الأساسي لأجهزة السينكرو:</td><td><b>نقل العزم / نقل الزوايا كهربيًا بين مكانين متباعدين</b></td></tr>
+<tr><td>2</td><td>وضع الصفر لمرسل التحكم:</td><td><b>انطباق محور ملف الدوار على محور أحد ملفات الثابت</b></td></tr>
+<tr><td>3</td><td>وضع الصفر لمحول التحكم:</td><td><b>تعامد محور ملف الدوار على محور ملف الثابت (90°)</b></td></tr>
+<tr><td>4</td><td>المتحكم الفرقي (Differential):</td><td><b>الثابت والدوار كلاهما عضو ملفوف بثلاثة ملفات</b></td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>مولد التاكو (Tachogenerator)</h3>
+<table class="st" style="margin-top:8px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:42%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>ثابت الزمن الميكانيكي لمولد التاكو يجب أن يكون:</td><td><b>صغيرًا</b> (استجابة سريعة)</td></tr>
+<tr><td>2</td><td>أنواع مولدات التاكو:</td><td><b>جميع ما سبق</b> (تيار مستمر - حثي - تزامني)</td></tr>
+<tr><td>3</td><td>العلاقة بين جهد الخرج والسرعة:</td><td><b>علاقة خطية</b></td></tr>
+<tr><td>4</td><td>تُستخدم فرش فضية في تاكو التيار المستمر:</td><td><b>للتقليل من الخطأ الناتج عن جهود التماس</b></td></tr>
+<tr><td>5</td><td>معايرة التاكومتر تتم:</td><td><b>كل فترة زمنية معينة (معايرة دورية)</b></td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>المحرك العام (Universal Motor)</h3>
+<table class="st" style="margin-top:8px">
+<tr><th style="width:36px">س</th><th>السؤال</th><th style="width:42%">الإجابة الصحيحة</th></tr>
+<tr><td>1</td><td>المحرك العام يعمل على:</td><td><b>التيار المستمر والمتردد معًا</b></td></tr>
+<tr><td>2</td><td>عند تشغيل محرك التوالي (DC) على مصدر متردد:</td><td><b>جميع ما سبق</b> (كفاءة منخفضة - معامل قدرة منخفض - شرارة عند الموحد)</td></tr>
+<tr><td>3</td><td>عند تشغيله على التيار المستمر يعطي:</td><td><b>عزمًا أكبر</b></td></tr>
+<tr><td>4</td><td>من خواص المحرك العام:</td><td><b>سرعة عالية عند جميع الأحمال + قدرة عالية مقارنة بحجمه</b></td></tr>
+</table>
+</div>
+<h2 id="s4">رابعًا: الآلات الكهربائية الصغيرة - أسئلة مقالية محلولة باختصار</h2>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س1: المحركات أحادية الوجه</h3><span class="tag ap">اللائحة: غير محددة</span><span class="tag s">السنة: غير مؤرخة</span>
+<ol class="steps" style="margin-top:10px">
+<li><b>لماذا تحتاج المحركات أحادية الوجه لوسيلة مساعدة لبدء الحركة؟</b> لأن الملف الواحد ينتج مجالًا نابضًا (وليس دوارًا) يتحلل إلى مجالين متعاكسين متساويين، فيلغي كل منهما الآخر عند السكون ويكون عزم البدء صفرًا. لذلك نحتاج ملفًا مساعدًا أو قطبًا مظللًا لإنتاج مجال دوار.</li>
+<li><b>عدد الطرق المستخدمة لبدء الحركة:</b> (1) مشطور الوجه (ملف مساعد مقاوم)، (2) ذو المكثف (مكثف بدء / مكثف دائم / ذو مكثفين)، (3) ذو الوجه المظلل.</li>
+<li><b>مميزات ذي مكثف البدء مقارنة بمشطور الوجه:</b> عزم بدء أكبر بكثير، تيار بدء أقل، معامل قدرة أفضل.</li>
+<li><b>مميزات ذي المكثف الدائم مقارنة بمشطور الوجه:</b> لا يحتاج مفتاح طرد مركزي، أهدأ صوتًا، كفاءة ومعامل قدرة أعلى.</li>
+<li><b>مميزات ذي المكثفين مقارنة بذي المكثف الدائم:</b> يجمع عزم البدء العالي (مكثف البدء) مع حسن الأداء أثناء التشغيل (المكثف الدائم).</li>
+<li><b>تطبيقات شائعة:</b> مشطور الوجه: مراوح وغسالات صغيرة؛ مكثف البدء: طلمبات وضواغط؛ المكثف الدائم: مراوح السقف والمكيفات؛ المظلل: مراوح صغيرة وأجهزة مكتبية.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س2: مولد التاكو</h3>
+<ol class="steps" style="margin-top:10px">
+<li><b>المتطلبات الواجب مراعاتها في التصميم:</b> علاقة خطية بين الجهد والسرعة، قطبية الجهد تدل على الاتجاه، ثابت زمن ميكانيكي صغير (قصور دوار منخفض)، تموج (ريبل) صغير، ثبات حراري، حجم صغير.</li>
+<li><b>أسباب الخطأ في تاكو التيار المستمر وعلاجها:</b> تغير المجال مع الحرارة، جهود تماس الفرش، رد فعل العضو المتحرك، مقاومة الحمل الصغيرة. العلاج: فرش فضية، مقاومة حمل كبيرة، تثبيت المجال، معايرة دورية.</li>
+<li><b>المعايرة:</b> بمقارنة قراءة التاكو بسرعة مرجعية معلومة (أو تاكو قياسي) على فترات دورية.</li>
+<li><b>تاكو التيار المستمر:</b> دينامو صغير بمجال ثابت (مغناطيس دائم)، والجهد المتولد E = K·φ·N يتناسب طرديًا مع السرعة.</li>
+<li><b>التاكو الحثي:</b> دوار قفص سنجابي، وعلى الثابت ملف إثارة (يغذى بجهد متردد) وملف خرج عمودي عليه؛ الجهد المستحث في ملف الخرج يتناسب مع السرعة وبتردد التغذية.</li>
+<li><b>التاكو التزامني:</b> مولد تزامني صغير بمغناطيس دائم على الدوار؛ جهد الخرج المتردد (قيمة وترددًا) يتناسب مع السرعة.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س3: محركات التحكم</h3>
+<ol class="steps" style="margin-top:10px">
+<li><b>تعريفات:</b> التسارع: معدل تغير السرعة مع الزمن. ثابت الزمن الميكانيكي: الزمن اللازم ليصل المحرك إلى 63.2% من سرعته النهائية عند تطبيق جهد ثابت. زمن عكس الحركة: الزمن من لحظة عكس جهد التحكم حتى استقرار المحرك على سرعته في الاتجاه المعاكس.</li>
+<li><b>اعتبارات التصميم:</b> نسبة عزم/قصور عالية، ثابت زمن ميكانيكي صغير، علاقة خطية بين العزم والسرعة، حجم صغير وقدرة/وزن عالية.</li>
+<li><b>الحصول على علاقة خطية (عزم-سرعة) من البدء حتى سرعة اللاحمل:</b> بجعل مقاومة الدوار عالية بحيث يكون ميل منحنى العزم-السرعة سالبًا شبه خطي.</li>
+<li><b>فائدة العلاقة الخطية:</b> استجابة سريعة وثبات في أنظمة التحكم المغلقة وسهولة التحليل والتنبؤ.</li>
+<li><b>محرك التحكم المتردد:</b> محرك حثي ثنائي الوجه: ملف مرجعي (جهد ثابت) وملف تحكم متعامد معه؛ العزم يتناسب مع جهد ملف التحكم، والدوار قفص سنجابي بمقاومة عالية.</li>
+<li><b>محرك الكاس المجرور (Drag cup):</b> دواره كأس ألومنيوم رقيق يدور في الفجوة بين ثابت داخلي وخارجي؛ قصوره منخفض جدًا فاستجابته أسرع.</li>
+<li><b>تعديلات محرك DC للتحكم (الدائرة المطبوعة):</b> دوار قرصي مطبوع بدون قلب حديدي: قصور شبه معدوم، ثابت زمن صغير جدًا، لا تموجات أسنان، وعلاقة عزم/تيار خطية.</li>
+<li><b>فائدة تصغير محاثة ملف المنتج (العضو المتحرك) وكيف تحققها:</b> لتقليل الثابت الزمني الكهربي وبالتالي استجابة أسرع؛ وتتحقق بدوار بدون قلب حديدي (قرصي أو كاس) وعدد لفات أقل مع مغناطيس قوي.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س4: المحرك العام والمحرك التنافري</h3>
+<ol class="steps" style="margin-top:10px">
+<li><b>المحرك العام:</b> محرك توالي يعمل على التيار المستمر والمتردد معًا، وسمي "عامًا" لعمومية تشغيله على النوعين. تركيبه: ملف مجال على التوالي مع عضو متحرك بموحد وفرش، وقلب مُشَرَّح (laminated) لتقليل الفقد على المتردد. خواصه: سرعة عالية، عزم بدء كبير، قدرة عالية مقارنة بالحجم، والسرعة تتغير كثيرًا مع الحمل.</li>
+<li><b>المحرك التنافري (Reluctance):</b> محرك تزامني صغير يعمل بميل المجال لغلق مساره عبر أقل ممانعة مغناطيسية. تركيبه: ثابت (أحادي أو ثلاثي الأوجه) ودوار بأقطاب بارزة بدون ملفات ولا إثارة مستمرة. خواصه: يدور بالسرعة التزامنية، بسيط ورخيص، عزمه صغير، ويحتاج وسيلة بدء (قفص سنجابي).</li>
+<li><b>عكس اتجاه المحرك العام:</b> بعكس أطراف ملف المجال أو أطراف العضو المتحرك (أحدهما فقط، وليس الاثنين معًا).</li>
+<li><b>عكس اتجاه المحرك التنافري أحادي الوجه:</b> بعكس أطراف أحد ملفي الثابت (الرئيسي أو المساعد).</li>
+<li><b>لماذا لا يبدأ المحرك التنافري من تلقاء نفسه عند توصيله بالمصدر؟</b> لأنه محرك تزامني لا ينتج عزم بدء عند السكون؛ يبدأ كمحرك حثي بفضل قفصه السنجابي ثم يتزامن قرب السرعة التزامنية.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س5: أجهزة التزامن الذاتية (Synchros)</h3>
+<ol class="steps" style="margin-top:10px">
+<li><b>التعريف:</b> محولات دوارة كهرومغناطيسية دقيقة تستخدم لنقل الزوايا أو العزوم الصغيرة كهربيًا بين مكانين متباعدين دون وصلة ميكانيكية.</li>
+<li><b>مرسل التحكم:</b> ثابت بثلاثة ملفات متباعدة 120°، ودوار بملف واحد يُغذى بجهد متردد عبر حلقات انزلاق.</li>
+<li><b>محول التحكم:</b> نفس التركيب تقريبًا لكن دواره عالي الممانعة ولا يُغذى؛ يستحث فيه جهد يمثل الخطأ الزاوي.</li>
+<li><b>لماذا يُصنع دوار محول التحكم على الشكل الصليبي (الشمسي)؟</b> لتكون ممانعته المغناطيسية ثابتة عند جميع الأوضاع الزاوية، فيكون جهد الخرج دقيقًا ويتناسب جيبيًا مع زاوية الانحراف.</li>
+<li><b>الفرق بين المرسل والمحول تركيبيًا:</b> دوار المرسل منخفض الممانعة ويُغذى من المصدر؛ دوار المحول عالي الممانعة ولا يُغذى ويُصنع على الشكل الصليبي.</li>
+<li><b>وضع الصفر:</b> مرسل التحكم: انطباق محور ملف الدوار على محور ملف الثابت (S2)؛ محول التحكم: تعامد محور ملف الدوار على محور ملف الثابت.</li>
+<li><b>المتحكم الفرقي:</b> ثابت ودوار كل منهما بثلاثة ملفات متباعدة 120°، يوصل بين مرسل ومستقبل ليعطي مجموع أو فرق زاويتين.</li>
+<li><b>الفرق بين المتحكم الفرقي ومستقبل التحكم:</b> دوار الفرقي ثلاثي الملفات، بينما دوار المستقبل ملف واحد (مثل المرسل).</li>
+<li><b>منظومة نقل المعلومات:</b> مرسل تحكم يحول الزاوية إلى جهود ثلاثية تُرسل إلى محول تحكم يقارنها بوضع دواره فيخرج جهد خطأ يتناسب مع فرق الزاويتين، وهذا الجهد يغذي مضخمًا يقود محرك تصحيح.</li>
+<li><b>منظومة نقل العزم:</b> مرسل ومستقبل دوارهما متصلان بنفس مصدر التغذية وملفات الثابت موصولة بينهما؛ عند إدارة دوار المرسل يتغير توزيع التيارات فيعيد مجال المستقبل توجيه نفسه فيدور دواره لنفس الزاوية.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>س6: محرك الخطوة (مقالي)</h3>
+<ol class="steps" style="margin-top:10px">
+<li><b>الفرق بين VR وPM:</b> VR: دوار حديدي مسنن بدون مغناطيس، عزم تثبيت صفري عند فصل التيار، زاوية خطوة صغيرة ودقة عالية. PM: دوار مغناطيس دائم، له عزم تثبيت، خطوة أكبر وعزم أعلى.</li>
+<li><b>حساب زاوية الخطوة:</b> θ = 360° ÷ (عدد مراحل الثابت × عدد أسنان الدوار) لمحرك VR، وبوجه عام θ = 360° ÷ عدد الخطوات لكل لفة.</li>
+<li><b>استخدامات:</b> طابعات، رؤوس الأقراص، آلات CNC، روبوتات، عدادات ولوحات أجهزة.</li>
+<li><b>عكس اتجاه الدوران:</b> بعكس تتابع تغذية ملفات الثابت.</li>
+<li><b>تركيب ونظرية VR:</b> ثابت بأقطاب ملفوفة (ثلاث مجموعات فأكثر) ودوار حديدي بأسنان؛ عند تغذية مجموعة يصطف الدوار عند أقل ممانعة، وبالتتابع يدور خطوة بخطوة.</li>
+<li><b>تركيب ونظرية PM:</b> دوار مغناطيس دائم بأقطاب N/S يتبع اتجاه المجال المتغير لملفات الثابت؛ ويحتفظ بعزم تثبيت عند فصل التيار. (والنوع الهجين يجمع أسنان VR مع مغناطيس PM لدقة وعزم أعلى.)</li>
+</ol>
+</div>
+<h2 id="s5">خامسًا: الوقاية والحماية - محلول</h2>
+
+<div class="card" style="margin-bottom:14px">
+<h3>أسئلة نظرية</h3><span class="tag ap">اللائحة: غير محددة</span><span class="tag s">السنة: غير مؤرخة</span>
+<ol class="steps" style="margin-top:10px">
+<li><b>العناصر الأساسية لأي منظومة وقاية:</b> كل ما يلي معًا: الريليهات، القواطع (CB)، البطارية ومصدر التيار المستمر، محولات التيار (CTs)، ومحولات الجهد (PTs).</li>
+<li><b>تعريفات:</b> الريليه: جهاز يتحسس العطل ويرسل إشارة فصل للقاطع. القاطع: مفتاح قدرة يفصل الدائرة آليا عند العطل ويتحمل قص التيار. زمن التخليص (Clearing time): الزمن من لحظة حدوث العطل حتى الفصل الكامل للقوس. زمن الريليه: الزمن من حدوث العطل حتى غلق الريليه لملامساته. الانتقائية (Selectivity): فصل الجزء المعطوب فقط مع بقاء باقي الشبكة في الخدمة.</li>
+<li><b>ريليهات الحث (Induction relays):</b> تعمل بمبدأ المحرك الحثي أحادي الوجه: مجالان مترددان متزاحان في الزمن والمكان يولدان تيارات دوامية في قرص (أو كاس) ألومنيوم فتنتج عزم دوران؛ تعمل على التيار المتردد فقط ولا تعمل على المستمر.</li>
+<li><b>ريليه بوخهولز (Buchholz):</b> ريليه غازي لحماية المحولات المغمورة في الزيت من الأعطال الداخلية. يركب في المواسير بين جسم المحول والخزان المتسع، ويتكون من عوامة مفصلية ومفتاح زئبقي: الأعطال البسيطة تولد غازات تتجمع فتعطي إنذارًا، والأعطال الشديدة تدفع الزيت بسرعة فتعطي إشارة فصل.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>مسألة 1: الوقاية التفاضلية لمحول 30 MVA</h3>
+<p style="margin:8px 0 4px;color:var(--mut);font-size:14px">محول 30 MVA بنسبة 11.5/69 kV توصيلته نجمة/دلتا. المطلوب: تحديد نسب محولات التيار لحمايته وقاية تفاضلية، علمًا أن نسبة محولات التيار على جانب 11.5 kV هي 3000/5.</p>
+<ol class="steps" style="margin-top:8px">
+<li>تيار جانب 11.5 kV: I = 30×10<sup>6</sup> ÷ (√3 × 11.5×10<sup>3</sup>) = <b>1506 A</b></li>
+<li>محولات التيار على جانب النجمة (11.5 kV) توصل <b>دلتا</b>: تيار ثانوي الوجه = 1506 × 5/3000 = 2.51 A، وتيار الريليه = 2.51 × √3 = <b>4.35 A</b> (أقل من 5 A - مناسب).</li>
+<li>تيار جانب 69 kV: I = 30×10<sup>6</sup> ÷ (√3 × 69×10<sup>3</sup>) = <b>251 A</b></li>
+<li>محولات التيار على جانب الدلتا (69 kV) توصل <b>نجمة</b>، ويجب أن يصل الريليه لنفس 4.35 A: النسبة المطلوبة = 251/4.35 ≈ 57.7/1، ونختار أقرب نسبة قياسية <b>300/5 (نسبة 60:1)</b> وتعوض بقية الفروق بحنفيات الريليه.</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3>مسألة 2: مقاومة تأريض نقطة الحياد لمولد</h3>
+<p style="margin:8px 0 4px;color:var(--mut);font-size:14px">مولد توربيني 6600 V، 2000 kW، معامل قدرة 0.8، معاوقة تفاعلية 12.5%، محمي بحماية Merz-Price، وأقل تيار تشغيل للريليه 200 A. المطلوب: مقاومة التأريض R لحماية 90% من الملف (أي 10% غير محمي).</p>
+<ol class="steps" style="margin-top:8px">
+<li>تيار الحمل الكامل: I = 2000×10<sup>3</sup> ÷ (√3 × 6600 × 0.8) = <b>218.7 A</b></li>
+<li>جهد الوجه: V<sub>ph</sub> = 6600/√3 = <b>3810 V</b></li>
+<li>المعاوقة لكل وجه: X = 0.125 × 3810/218.7 = <b>2.18 Ω</b></li>
+<li>الجزء غير المحمي 10%: جهد العطل = 0.1 × 3810 = 381 V، والمعاوقة المتبقية = 0.1 × 2.18 = 0.218 Ω</li>
+<li>من تيار التشغيل: 200 = 381 ÷ √(R² + 0.218²) ⟹ √(R² + 0.047) = 1.905 ⟹ <b>R ≈ 1.9 Ω</b></li>
+</ol>
+<p style="color:var(--mut);font-size:14px;margin:8px 0 0">ملاحظة: لو كان المطلوب 25% غير محمي (حماية 75%) تكون R ≈ 4.7 Ω بنفس الطريقة.</p>
+</div>
+
+<h2 id="s6">سادسًا: المتحكم المنطقي المبرمج PLC - ملخص أسئلة</h2>
+
+<div class="card" style="margin-bottom:14px">
+<ol class="steps" style="margin-top:10px">
+<li><b>مكونات PLC:</b> وحدة التغذية، وحدة الإدخال، وحدة المعالجة المركزية CPU، الذاكرة، وحدة الإخراج، وحدة البرمجة.</li>
+<li><b>مميزات PLC:</b> حجم صغير وتكلفة منخفضة، سرعة تنفيذ عالية، حماية البرنامج من الفقد وسهولة التعامل معه، إمكانية تجربة البرنامج قبل التركيب الفعلي، سهولة تصحيح الأخطاء وتحديد مكان الأعطال، سهولة البرمجة والتعديل دون تغيير التوصيلات، وإمكانية إعادة الاستخدام.</li>
+<li><b>أهميته:</b> سرعة الاستجابة وتنفيذ متطلبات التحكم الدقيق في الأنظمة الصناعية.</li>
+<li><b>استخداماته:</b> التحكم في أكثر من محرك، تشغيل محركات نجمة/دلتا، دوائر التحكم بالمتممات (التلامسات) والمرحلات.</li>
+<li><b>أنواع الذاكرة في PLC:</b> RAM لبرامج وبيانات العمل المؤقتة، ROM لنظام التشغيل الثابت، EPROM تمحى بالأشعة فوق البنفسجية، EEPROM تمحى كهربيًا، وFlash/Firmware للبرنامج الثابت.</li>
+<li><b>تمرين مخطط السلم (تشغيل وعكس محرك):</b> تخصيص: I0.0 = زر قفل (NC)، I0.1 = زر أمام، I0.2 = زر خلف، Q4.1 = كونتاكتور أمام K1، Q4.2 = كونتاكتور خلف K2.
+<br>الرنج الأول (أمام): I0.0 (NC) بالتوالي مع I0.2/Q4.2 كتشابك (NC)، و( I0.1 بالتوازي مع Q4.1 للتثبيت الذاتي ) ⟹ Q4.1
+<br>الرنج الثاني (خلف): نفس الفكرة مع I0.2 كبداية وQ4.1 كتشابك ⟹ Q4.2
+<br>الفكرة: تشابك متبادل يمنع عمل الاتجاهين معًا، وتثبيت ذاتي يبقي التشغيل بعد رفع اليد من الزر.</li>
+</ol>
+</div>
+
+<h2 id="s7">سابعًا: ملخص قوانين سريعة للمذاكرة</h2>
+<div class="card">
+<div class="fn">المحرك الحثي</div>
+<div class="fm"><div class="lt">Ns = 120 f / P &nbsp;&nbsp;,&nbsp;&nbsp; s = (Ns - N)/Ns &nbsp;&nbsp;,&nbsp;&nbsp; f<sub>r</sub> = s · f</div><div class="ar">Ns سرعة المجال التزامنية (لفة/دقيقة)، s الانزلاق، fr تردد الدوار</div></div>
+<div class="fn" style="margin-top:12px">تصحيح معامل القدرة بالمكثفات</div>
+<div class="fm"><div class="lt">Q<sub>c</sub> = P (tan θ<sub>1</sub> - tan θ<sub>2</sub>) &nbsp;&nbsp;,&nbsp;&nbsp; C = Q<sub>c</sub> / (2π f V²)</div><div class="ar">Qc القدرة غير الفعالة المطلوب تعويضها، θ1 قبل التصحيح وθ2 بعده</div></div>
+<div class="fn" style="margin-top:12px">هبوط الجهد في مغذٍّ بأحمال موزعة</div>
+<div class="fm"><div class="lt">VD = Σ ( I<sub>i</sub> · r · l<sub>i</sub> )</div><div class="ar">تُجمع مساهمة كل حمل حتى نقطة التغذية؛ وللحمل الموزع بانتظام يكافئ حملًا كليًا مركزًا في منتصف المسافة: VD = ½ · r · L · I</div></div>
+<div class="fn" style="margin-top:12px">محرك منفصل الأوجه (Split-phase)</div>
+<div class="fm"><div class="lt">I<sub>t</sub> = I<sub>m</sub> + I<sub>a</sub> (جمعًا متجهيًا)</div><div class="ar">التيار الكلي = مجموع متجه تيار الملف الرئيسي وتيار الملف المساعد</div></div>
+</div>
+</main>
+<footer>إعداد المهندسة نوري · <a href="https://www.youtube.com/channel/UC4sC48vHZ5s32mkbBstbjHA">قناة المهندسة نوري على يوتيوب</a><br><a href="upload.html">ارفع امتحاناً سابقاً</a> · <a href="feedback.html">أرسل ملاحظاتك</a> · نسخة تجريبية</footer><nav class="tab"><a href="index.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a><a href="division-power.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>الشعبة</a><a href="practice.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>تدريب</a><a href="exams-solved.html" class="on"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>محلولة</a><a href="jobs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>وظائف</a><a href="programs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>برامج</a><a href="graduation.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>التخرج</a></nav>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")</script></body></html>
