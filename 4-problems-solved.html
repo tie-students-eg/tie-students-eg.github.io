@@ -1,0 +1,261 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>مسائل تدريبية محلولة خطوة بخطوة | دليل طلاب التكنولوجيا والتعليم الصناعي</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0c2340"><style>@font-face{font-family:Cairo;font-weight:400;src:url(cairo-400.ttf)}@font-face{font-family:Cairo;font-weight:600;src:url(cairo-600.ttf)}@font-face{font-family:Cairo;font-weight:800;src:url(cairo-800.ttf)}
+:root{--navy:#0c2340;--blue:#1d5fd1;--blue2:#e8f0fd;--gold:#e8a317;--ink:#1b2738;--mut:#5d6b7e;--bg:#f5f7fb;--line:#e1e7f0;--ok:#168a4a;--bad:#c93a3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Cairo,"Noto Sans Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px;padding-bottom:78px}
+.ic{width:22px;height:22px;flex:none}a{color:var(--blue)}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5}.top .in{max-width:980px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#f7c85a);color:var(--navy);display:grid;place-items:center}.logo .ic{width:26px;height:26px}
+.brand b{display:block;font-weight:800;font-size:17px;line-height:1.3}.brand span{font-size:12px;color:#b8c7de}
+.dnav{display:none;margin-inline-start:auto;gap:4px}.dnav a{color:#cfdbef;text-decoration:none;padding:8px 12px;border-radius:10px;font-size:14px;font-weight:600}.dnav a.on,.dnav a:hover{background:#ffffff1c;color:#fff}
+.tab{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:6;padding-bottom:env(safe-area-inset-bottom)}
+.tab a{flex:1;text-align:center;text-decoration:none;color:var(--mut);font-size:11px;font-weight:600;padding:8px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:0;line-height:1.5}.tab a.on{color:var(--blue)}.tab a.on .ic{stroke-width:2.3}
+@media(min-width:760px){.dnav{display:flex}.tab{display:none}body{padding-bottom:0}}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,#15407a 100%);color:#fff;padding:34px 16px 62px}.hero .in{max-width:980px;margin:auto}
+.hero h1{margin:0 0 8px;font-size:28px;font-weight:800;line-height:1.5}.hero p{margin:0;color:#cfdbef;max-width:560px}
+.pill{display:inline-flex;gap:6px;align-items:center;background:#ffffff1c;border-radius:99px;padding:2px 12px;font-size:13px;margin-bottom:12px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--navy);padding:10px 20px;border-radius:12px;font-weight:800;text-decoration:none;border:0;font-family:inherit;font-size:16px;cursor:pointer}.btn.g{background:#ffffff1c;color:#fff}.btn.b{background:var(--blue);color:#fff}
+main{max-width:980px;margin:auto;padding:0 16px 24px}.pull{margin-top:-38px}
+.ph{padding:26px 16px 22px;background:linear-gradient(160deg,var(--navy),#15407a);color:#fff}.ph .in{max-width:980px;margin:auto}.ph h1{margin:0;font-size:24px;font-weight:800}.ph p{margin:4px 0 0;color:#cfdbef;font-size:14px}.crumb{font-size:13px;color:#b8c7de;margin-bottom:6px}.crumb a{color:#b8c7de}
+h2{font-size:20px;font-weight:800;color:var(--navy);margin:26px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 10px #0c23400d}
+a.card{text-decoration:none;color:inherit;display:block;transition:.15s}a.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px #0c234018}
+.it{width:46px;height:46px;border-radius:13px;background:var(--blue2);color:var(--blue);display:grid;place-items:center;margin-bottom:10px}.it.gold{background:#fdf1d3;color:#a96f00}.it.gr{background:#e2f5ea;color:var(--ok)}.it.mu{background:#eef1f5;color:#8995a6}
+.card h3{margin:0 0 4px;font-size:17px;font-weight:800;color:var(--navy)}.card p{margin:0;color:var(--mut);font-size:14.5px}
+.tag{display:inline-block;background:var(--blue2);color:var(--blue);border-radius:99px;padding:0 10px;font-size:12px;font-weight:600;margin:8px 4px 0 0}.tag.s{background:#eef1f5;color:var(--mut)}.tag.ok{background:#e2f5ea;color:var(--ok)}
+.note{display:flex;gap:10px;background:#fff8e6;border:1px solid #f3dfa6;color:#6b4e00;border-radius:12px;padding:10px 14px;font-size:14px;margin:12px 0}.note .ic{width:20px;height:20px;margin-top:4px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;position:relative;padding:0 52px 14px 0}.steps li:before{content:counter(s);position:absolute;right:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px}
+.steps li b{color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{background:#fff;border-radius:14px;padding:12px;text-align:center;border:1px solid var(--line)}.stat b{display:block;font-size:22px;color:var(--blue);font-weight:800;line-height:1.4}.stat span{font-size:12.5px;color:var(--mut)}
+.q h3{font-size:16px}.qn{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--navy);color:#fff;font-size:14px;margin-inline-end:8px}
+.opt{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer;background:#fff}.opt:hover{border-color:#9db8ea}.opt input{accent-color:var(--blue);width:18px;height:18px}
+.opt.ok{border-color:var(--ok);background:#e9f8ef}.opt.no{border-color:var(--bad);background:#fdeded}
+.bar{height:8px;background:#dde5f2;border-radius:9px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;width:0;background:var(--blue);transition:.2s}
+.res{display:none;text-align:center}.res b{font-size:34px;color:var(--blue);display:block;line-height:1.3}
+table.st{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}.st th{text-align:right;color:var(--mut);font-weight:600;font-size:12.5px;border-bottom:1px solid var(--line);padding:4px 6px}.st td{padding:5px 6px;border-bottom:1px solid #f0f3f8;vertical-align:top}.sy{font-weight:800;color:var(--blue);white-space:nowrap;text-align:right;font-family:'Times New Roman',serif;font-size:16px}.un{color:var(--mut);white-space:nowrap}
+.fm{background:var(--blue2);border-radius:12px;padding:12px 14px;font-family:'Times New Roman',serif;font-size:21px;color:var(--navy);overflow-x:auto;font-style:italic}.fm .ar{font-style:normal;font-family:Cairo,sans-serif;font-size:17px;text-align:right}.fm .lt{text-align:left}.fm div+div{margin-top:6px}.fn{font-weight:800;color:var(--navy);margin-bottom:8px;font-size:14.5px}.fcard{margin-bottom:12px}
+.tag.ap{background:#fdf1d3;color:#a96f00;margin:0 8px 0 0}
+form .fl{display:block;font-weight:700;color:var(--navy);margin-bottom:14px;font-size:15px}form input,form select,form textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:16px;background:#fff;color:var(--ink)}form input[type=file]{margin-bottom:6px}
+footer{background:var(--navy);color:#b8c7de;text-align:center;padding:22px 16px 30px;font-size:13.5px}footer a{color:#fff}
+</style></head><body>
+<div class="top"><div class="in"><div class="logo"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="brand"><b>دليل طلاب التكنولوجيا والتعليم الصناعي</b><span>مواد · امتحانات · وظائف · مشاريع تخرج</span></div><nav class="dnav"><a href="index.html" class="">الرئيسية</a><a href="division-power.html" class="">الشعبة</a><a href="practice.html" class="">تدريب</a><a href="exams-solved.html" class="">محلولة</a><a href="jobs.html" class="">وظائف</a><a href="programs.html" class="">برامج</a><a href="graduation.html" class="">التخرج</a><a href="upload.html" class="">ارفع امتحان</a><a href="feedback.html" class="">ملاحظات</a></nav></div></div>
+<div class="ph"><div class="in"><div class="crumb"><a href="index.html">الرئيسية</a> / مسائل المنهج</div><h1>مسائل تدريبية محلولة خطوة بخطوة</h1><p>معالجات · آلات كهربائية · وقاية وحماية · PLC — مسائل تدريبية من تأليفنا على موضوعات مرتبطة بالمنهج</p></div></div><main style="padding-top:16px"><div class="note"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div>مسائل تدريبية <b>من تأليفنا</b> على موضوعات مرتبطة بالمنهج (ليست منقولة من أي كتاب أو منهج رسمي)، محلولة خطوة بخطوة للمذاكرة. <b>غير رسمية</b> — راجع مع مدرس المادة. ملاحظة بصدق: لم نراجع بعد مطابقة هذه المسائل مع توزيع موضوعات اللائحة الرسمية، فاعتبرها تدريبًا عامًا على المهارات، ووسم اللائحة "غير محدد" لحين تأكيده.</div></div>
+
+<h2>المعالجات الدقيقة (8085 / Z80)</h2>
+<p style="color:var(--mut);font-size:13px;margin:0 0 8px">يقابل مقرر EPM662 معالجات دقيقة في اللائحة الجديدة (قرار 4792/2022، اختياري 6 - الفصل السادس) - <a href="epm-map.html">خريطة المقررات</a>. التحقق من انطباقها على دفعتك مع شؤون الطلاب.</p>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">1</span>عدد خطوط العناوين</h3>
+<p>ذاكرة سعتها 512 كيلوبايت. احسب عدد خطوط العناوين اللازمة لعنونتها بالكامل.</p>
+<ol class="steps" style="margin-top:8px">
+<li>512 كيلوبايت = 512 × 1024 = 2<sup>9</sup> × 2<sup>10</sup> = 2<sup>19</sup> بايت</li>
+<li>عدد خطوط العناوين n يحقق 2<sup>n</sup> = 2<sup>19</sup></li>
+<li><b>إذن n = 19 خطًا</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">2</span>برنامج جمع بايتين مع الحمل</h3>
+<p>اكتب برنامج 8085 لجمع محتوى الموقعين E100 وE101 وتخزين الناتج في E102 وقيمة الحمل في E103.</p>
+<table class="st" style="margin-top:6px">
+<tr><th>الأمر</th><th>الشرح</th></tr>
+<tr><td dir="ltr">LDA E100</td><td>A = محتوى E100</td></tr>
+<tr><td dir="ltr">MOV B, A</td><td>حفظ العدد الأول في B</td></tr>
+<tr><td dir="ltr">LDA E101</td><td>A = محتوى E101</td></tr>
+<tr><td dir="ltr">ADD B</td><td>A = العددان مجموعين، ويتأثر علم الحمل CY</td></tr>
+<tr><td dir="ltr">STA E102</td><td>تخزين البايت الأدنى من الناتج</td></tr>
+<tr><td dir="ltr">MVI A, 00</td><td>تصفير A دون المساس بـ CY</td></tr>
+<tr><td dir="ltr">ADC A</td><td>A = 0 + 0 + CY = قيمة الحمل (0 أو 1)</td></tr>
+<tr><td dir="ltr">STA E103</td><td>تخزين الحمل</td></tr>
+</table>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">3</span>حالة الأعلام بعد عملية جمع</h3>
+<p>إذا كان A = 5AH وأضفنا إليه 3CH، ما الناتج وما حالة أعلام S وZ وAC وP وCY؟</p>
+<ol class="steps" style="margin-top:8px">
+<li>5A + 3C = 96H (0101 1010 + 0011 1100 = 1001 0110)</li>
+<li>S = 1 لأن البت الأعلى للناتج = 1 (ناتج سالب بنظام المتمم)</li>
+<li>Z = 0 لأن الناتج ليس صفرًا</li>
+<li>AC = 1 لأن A + C = 10 + 12 = 22 أكبر من 15، فيحدث حمل من البت الثالث للرابع</li>
+<li>P = 1 لأن عدد الآحاد في 1001 0110 = أربعة (عدد زوجي)</li>
+<li>CY = 0 لأن الناتج لم يتجاوز FFH</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">4</span>كلمة تحكم 8255</h3>
+<p>احسب كلمة التحكم لتهيئة 8255: المنفذ A مخرج، المنفذ B دخل، النصف الأعلى من C مخرج، النصف الأدنى من C دخل، والجميع في النمط 0.</p>
+<ol class="steps" style="margin-top:8px">
+<li>D7 = 1 (بت تفعيل نمط التهيئة)</li>
+<li>D6 D5 = 00 (المجموعة A نمط 0) وD4 = 0 (المنفذ A مخرج) وD3 = 0 (النصف الأعلى من C مخرج)</li>
+<li>D2 = 0 (المجموعة B نمط 0) وD1 = 1 (المنفذ B دخل) وD0 = 1 (النصف الأدنى من C دخل)</li>
+<li>الكلمة: 1000 1011 = <b>8BH</b> — وتُرسل بأمر OUT إلى عنوان مسجل التحكم</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">5</span>تنظيم الذاكرة بالبلوكات وعناوين الشرائح</h3>
+<p>نظام ذاكرة سعته 64 كيلوبايت مبني من شرائح سعة كل منها 16 كيلوبايت. احسب عدد الشرائح، وعدد خطوط العناوين لكل شريحة، وعنواني أول وآخر بايت في الشريحة الثالثة.</p>
+<ol class="steps" style="margin-top:8px">
+<li>عدد الشرائح = 64K / 16K = <b>4 شرائح</b></li>
+<li>كل شريحة 16KB = 2<sup>14</sup>، فتحتاج <b>14 خط عناوين</b> داخليًا، ويُستخدم الخطان A14 وA15 لمنتخب الشرائح</li>
+<li>البلوكات: الأولى 0000-3FFF، الثانية 4000-7FFF، الثالثة 8000-BFFF، الرابعة C000-FFFF</li>
+<li>الشريحة الثالثة: أول بايت <b>8000</b> وآخر بايت <b>BFFF</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">6</span>دورات الآلة لأوامر الإدخال والإخراج</h3>
+<p>كم عدد دورات الآلة اللازمة لتنفيذ الأمر IN 05 في 8085؟ وما هي كل دورة؟</p>
+<ol class="steps" style="margin-top:8px">
+<li>الدورة الأولى: جلب شفرة الأمر (Opcode Fetch)</li>
+<li>الدورة الثانية: قراءة البايت الثاني من الذاكرة (رقم المنفذ 05)</li>
+<li>الدورة الثالثة: قراءة البيانات من منفذ الإدخال (I/O Read)</li>
+<li><b>المجموع: 3 دورات آلة</b> — وبنفس المنطق OUT 05: جلب، قراءة رقم المنفذ، ثم كتابة في منفذ الإخراج (I/O Write)</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">7</span>نتيجة التدوير الدائري</h3>
+<p>إذا كان A = 85H، ما محتوى التراكم بعد تدوير دائري يمين (بدون حامل) مرتين؟</p>
+<ol class="steps" style="margin-top:8px">
+<li>85H = 1000 0101</li>
+<li>بعد التدوير الأول يمينًا: البت الأيمن (1) ينتقل للأعلى ⟹ 1100 0010 = C2H</li>
+<li>بعد التدوير الثاني: البت الأيمن (0) ينتقل للأعلى ⟹ 0110 0001 = <b>61H</b></li>
+</ol>
+</div>
+
+<h2>الآلات الكهربائية</h2>
+<p style="color:var(--mut);font-size:13px;margin:0 0 8px">يقابل مقرري EPM701 (آلات أحادية الوجه، الفصل السابع) وEPM771 (آلات كهربية خاصة، اختياري 7) - <a href="epm-map.html">خريطة المقررات</a>.</p>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">1</span>سرعة وانزلاق محرك حثي</h3>
+<p>محرك حثي ثلاثي الأوجه، 4 أقطاب، يعمل على تردد 50 هرتز، وسرعته 1440 لفة/دقيقة. احسب السرعة التزامنية والانزلاق وتردد الدوار.</p>
+<ol class="steps" style="margin-top:8px">
+<li>Ns = 120 f / P = 120 × 50 / 4 = <b>1500 لفة/دقيقة</b></li>
+<li>s = (Ns - N) / Ns = (1500 - 1440) / 1500 = 0.04 = <b>4%</b></li>
+<li>تردد الدوار: f<sub>r</sub> = s × f = 0.04 × 50 = <b>2 هرتز</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">2</span>تصحيح معامل القدرة</h3>
+<p>مصنع قدرته الفعلية 100 كيلوواط، معامل قدرته 0.7، والمطلوب رفعه إلى 0.95. احسب قدرة المكثفات اللازمة.</p>
+<ol class="steps" style="margin-top:8px">
+<li>θ<sub>1</sub> = cos<sup>-1</sup>(0.7) ⟹ tan θ<sub>1</sub> ≈ 1.02</li>
+<li>θ<sub>2</sub> = cos<sup>-1</sup>(0.95) ⟹ tan θ<sub>2</sub> ≈ 0.33</li>
+<li>Q<sub>c</sub> = P (tan θ<sub>1</sub> - tan θ<sub>2</sub>) = 100 × (1.02 - 0.33) ≈ <b>69 كيلو فار</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">3</span>زاوية خطوة محرك الخطوة</h3>
+<p>محرك خطوة ذو ممانعة متغيرة (VR) له 3 مراحل على الثابت ودوار به 8 أسنان. احسب زاوية الخطوة وعدد الخطوات لكل لفة كاملة.</p>
+<ol class="steps" style="margin-top:8px">
+<li>θ = 360° / (عدد المراحل × عدد أسنان الدوار) = 360 / (3 × 8) = <b>15°</b></li>
+<li>عدد الخطوات لكل لفة = 360 / 15 = <b>24 خطوة</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">4</span>قراءة مولد التاكو</h3>
+<p>مولد تاكو حساسيته 6 فولت لكل 1000 لفة/دقيقة. إذا كان جهد خرجه 21 فولت، فما سرعة المحرك؟</p>
+<ol class="steps" style="margin-top:8px">
+<li>العلاقة خطية: N = V ÷ الحساسية</li>
+<li>N = 21 / 6 × 1000 = <b>3500 لفة/دقيقة</b></li>
+</ol>
+</div>
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">5</span>هبوط الجهد في مغذٍّ بحمل موزع</h3>
+<p>مغذٍّ مقاومته 0.1 أوم/كم وطوله 2 كم، يغذي حملًا موزعًا بالتساوي على طوله تياره الكلي 100 أمبير. احسب هبوط الجهد الكلي.</p>
+<ol class="steps" style="margin-top:8px">
+<li>الحمل الموزع بانتظام يكافئ نفس الحمل الكلي مركزًا في منتصف المسافة</li>
+<li>VD = ½ × r × L × I = ½ × 0.1 × 2 × 100 = <b>10 فولت</b></li>
+<li>للتحقق بالتكامل: تيار أي مقطع يتناقص خطيًا من 100 A عند المصدر إلى صفر عند النهاية، ومتوسطه النصف</li>
+</ol>
+</div>
+<h2>الوقاية والحماية</h2>
+<p style="color:var(--mut);font-size:13px;margin:0 0 8px">يقابل مقرر EPM703 نظم وقاية (الفصل السابع) - <a href="epm-map.html">خريطة المقررات</a>.</p>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">1</span>اختيار نسبة محول التيار</h3>
+<p>محول قدرة 5 ميجا فولت أمبير، جهد جانب الحمل 11 كيلو فولت. احسب تيار الحمل الكامل واختر نسبة محول تيار مناسبة (الثانوي القياسي 5 أمبير).</p>
+<ol class="steps" style="margin-top:8px">
+<li>I = S / (√3 × V) = 5×10<sup>6</sup> / (1.732 × 11×10<sup>3</sup>) ≈ <b>262 أمبير</b></li>
+<li>نختار أقرب نسبة قياسية أعلى من تيار الحمل: <b>300/5</b></li>
+<li>تحقق: عند الحمل الكامل يكون التيار الثانوي = 262 × 5/300 ≈ 4.4 أمبير (أقل من 5 - مناسب)</li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">2</span>زمن التخليص الكلي</h3>
+<p>منظومة وقاية زمن ريليهها 0.1 ثانية وزمن فصل القاطع 0.08 ثانية. احسب زمن التخليص الكلي وقيمته بعدد دورات التيار على تردد 50 هرتز.</p>
+<ol class="steps" style="margin-top:8px">
+<li>زمن التخليص = زمن الريليه + زمن القاطع = 0.1 + 0.08 = <b>0.18 ثانية</b></li>
+<li>زمن الدورة الواحدة على 50 هرتز = 1/50 = 0.02 ثانية</li>
+<li>عدد الدورات = 0.18 / 0.02 = <b>9 دورات</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">3</span>تيار الالتقاط ومضاعف التيار (PSM)</h3>
+<p>ريليه زائد تيار موصول بمحول تيار 400/5 ومضبوط على 100%. احسب تيار الالتقاط الابتدائي، ثم احسب مضاعف تيار الضبط عند عطل تياره 4000 أمبير.</p>
+<ol class="steps" style="margin-top:8px">
+<li>عند ضبط 100% يلتقط الريليه عند تيار ثانوي 5 أمبير، أي تيار ابتدائي = <b>400 أمبير</b></li>
+<li>التيار الثانوي عند العطل = 4000 × 5/400 = 50 أمبير</li>
+<li>PSM = تيار العطل الثانوي / تيار الالتقاط = 50 / 5 = <b>10</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">4</span>التيار الثانوي لمحول التيار</h3>
+<p>محول تيار نسبته 1000/5 يمر في ابتدائه تيار 800 أمبير. احسب التيار الثانوي.</p>
+<ol class="steps" style="margin-top:8px">
+<li>I<sub>2</sub> = I<sub>1</sub> × (5/1000)</li>
+<li>I<sub>2</sub> = 800 × 5/1000 = <b>4 أمبير</b></li>
+</ol>
+</div>
+
+<h2>المتحكم المنطقي المبرمج PLC</h2>
+<p style="color:var(--mut);font-size:13px;margin:0 0 8px">يقابل مقرر EPM702 متحكمات مبرمجة (الفصل السابع) - <a href="epm-map.html">خريطة المقررات</a>.</p>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">1</span>تصميم رنج تشغيل محرك مع تثبيت ذاتي</h3>
+<p>المطلوب: زر تشغيل I0.1 يشغل المحرك Q4.0 ويظل يعمل بعد رفع اليد، وزر إيقاف I0.0 (مغلق عادة) يوقفه.</p>
+<ol class="steps" style="margin-top:8px">
+<li>ضع I0.0 (NC) على التوالي في بداية الرنج - فصله يقطع كل شيء</li>
+<li>ضع I0.1 (NO زر التشغيل) بالتوازي مع ملامس Q4.0 (NO) - التوازي هو التثبيت الذاتي</li>
+<li>نهاية الرنج: الملف Q4.0</li>
+<li>المنطق: <b>Q4.0 = I0.0 (NC) · ( I0.1 + Q4.0 )</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">2</span>رنج إنذار بحساسين</h3>
+<p>المطلوب: جرس إنذار Q4.3 يعمل إذا فُتح أي من حساسي الأبواب I0.3 أو I0.4، ويتوقف بزر إيقاف I0.0 (NC)، مع تثبيت ذاتي حتى يبقى الجرس يعمل بعد إغلاق الباب.</p>
+<ol class="steps" style="margin-top:8px">
+<li>I0.0 (NC) على التوالي في بداية الرنج</li>
+<li>الحساسان I0.3 وI0.4 بالتوازي (أي واحد يكفي)، وبالتوازي معهما ملامس Q4.3 للتثبيت</li>
+<li>نهاية الرنج: الملف Q4.3</li>
+<li>المنطق: <b>Q4.3 = I0.0 (NC) · ( I0.3 + I0.4 + Q4.3 )</b></li>
+</ol>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+<h3><span class="qn">3</span>تشغيل وعكس محرك مع تشابك</h3>
+<p>المطلوب: زر I0.1 يشغل الاتجاه الأمامي Q4.1، وزر I0.2 يشغل الاتجاه الخلفي Q4.2، وزر إيقاف I0.0 (NC)، بحيث يستحيل عمل الاتجاهين معًا.</p>
+<ol class="steps" style="margin-top:8px">
+<li>الرنج الأول: I0.0 (NC) على التوالي، ثم ملامس Q4.2 (NC) كتشابك، ثم ( I0.1 بالتوازي مع Q4.1 للتثبيت )، ثم الملف Q4.1</li>
+<li>الرنج الثاني: I0.0 (NC)، ثم ملامس Q4.1 (NC) كتشابك، ثم ( I0.2 بالتوازي مع Q4.2 )، ثم الملف Q4.2</li>
+<li>المنطق: <b>Q4.1 = I0.0 · Q4.2̅ · ( I0.1 + Q4.1 )</b> و <b>Q4.2 = I0.0 · Q4.1̅ · ( I0.2 + Q4.2 )</b></li>
+<li>الفكرة: التشابك المتبادل (ملامس مغلق عادة من الاتجاه الآخر) يمنع التشغيل المتزامن، والتثبيت الذاتي يبقي الدوران بعد رفع اليد</li>
+</ol>
+</div>
+
+<div class="card">
+<h3>ملاحظات مهمة لهذه الصفحة</h3>
+<p style="color:var(--mut);font-size:14px;margin:0">كل مسائل هذه الصفحة من تأليفنا لتدريبك على خطوات الحل، وليست منقولة من كتب أو امتحانات أو منهج رسمي، ولم تُراجع مطابقتها مع اللائحة الرسمية بعد. ستُضاف مسائل ومواد جديدة تباعًا، وعند اعتماد خريطة موضوعات رسمية سنشير لمصدر كل مجموعة. وسم اللائحة: <b>غير محدد</b> لحين تأكيده.</p>
+</div>
+</main>
+<footer>إعداد المهندسة نوري · <a href="https://www.youtube.com/channel/UC4sC48vHZ5s32mkbBstbjHA">قناة المهندسة نوري على يوتيوب</a><br><a href="upload.html">ارفع امتحاناً سابقاً</a> · <a href="feedback.html">أرسل ملاحظاتك</a> · نسخة تجريبية</footer><nav class="tab"><a href="index.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a><a href="division-power.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>الشعبة</a><a href="practice.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>تدريب</a><a href="exams-solved.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>محلولة</a><a href="jobs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>وظائف</a><a href="programs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>برامج</a><a href="graduation.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>التخرج</a></nav>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")</script></body></html>
