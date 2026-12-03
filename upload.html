@@ -46,9 +46,74 @@ footer{background:var(--navy);color:#b8c7de;text-align:center;padding:22px 16px 
 <label class="fl">الفصل الدراسي<select name="term"><option>الأول</option><option>الثاني</option><option>دور ثان</option></select></label>
 <label class="fl">الفرقة<select name="level"><option>الأولى</option><option>الثانية</option><option>الثالثة</option><option>الرابعة</option></select></label>
 <label class="fl">الشعبة (اختياري)<input name="division" maxlength="60"></label>
-<label class="fl">صورة أو ملف الامتحان (حتى 3 ملفات، الحد الأقصى 8 ميجا إجمالاً)<input type="file" name="file1" accept="image/*,.pdf" required><input type="file" name="file2" accept="image/*,.pdf"><input type="file" name="file3" accept="image/*,.pdf"></label>
+<label class="fl">صورة أو ملف الامتحان (حتى 3 ملفات — الصور الكبيرة بتتضغط لوحدها قبل الإرسال)<input type="file" name="file1" accept="image/*,.pdf" required><input type="file" name="file2" accept="image/*,.pdf"><input type="file" name="file3" accept="image/*,.pdf"></label>
 <label class="fl">ملاحظات (اختياري)<textarea name="notes" rows="3" maxlength="500"></textarea></label>
 <label class="fl">اسمك (اختياري)<input name="sender-name" maxlength="60"></label>
 <button class="btn b" type="submit" style="width:100%;justify-content:center;margin-top:8px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg> إرسال للمراجعة</button></form></main>
 <footer>إعداد المهندسة نوري · <a href="https://www.youtube.com/channel/UC4sC48vHZ5s32mkbBstbjHA">قناة المهندسة نوري على يوتيوب</a><br><a href="upload.html">ارفع امتحاناً سابقاً</a> · <a href="feedback.html">أرسل ملاحظاتك</a> · نسخة تجريبية</footer><nav class="tab"><a href="index.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>الرئيسية</a><a href="division-power.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>الشعبة</a><a href="practice.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>تدريب</a><a href="exams-solved.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>محلولة</a><a href="jobs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>وظائف</a><a href="programs.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>برامج</a><a href="graduation.html" class=""><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>التخرج</a></nav>
+<script>
+(function(){
+  var form=document.querySelector('form[name="exam-upload"]');
+  if(!form)return;
+  var MAX=9.5*1024*1024;
+  var btn=form.querySelector('button[type=submit]');
+  var btnHTML=btn.innerHTML;
+  var msg=document.createElement('div');
+  msg.style.cssText='display:none;margin:10px 0 0;padding:10px 14px;border-radius:10px;font-size:14px;font-weight:600;text-align:center';
+  btn.parentNode.insertBefore(msg,btn);
+  function show(t,ok){msg.textContent=t;msg.style.display='block';msg.style.background=ok?'#e8f6ee':'#fdeaea';msg.style.color=ok?'#168a4a':'#c93a3a';}
+  function compress(f){
+    return new Promise(function(res){
+      var img=new Image();
+      var url=URL.createObjectURL(f);
+      img.onload=function(){
+        var w=img.width,h=img.height,m=1600;
+        if(w>m||h>m){var sc=m/Math.max(w,h);w=Math.round(w*sc);h=Math.round(h*sc);}
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0,w,h);
+        URL.revokeObjectURL(url);
+        c.toBlob(function(b){
+          if(!b){res(f);return;}
+          var nf=new File([b],f.name.replace(/\.[^.]+$/,'')+'.jpg',{type:'image/jpeg'});
+          res(nf.size<f.size?nf:f);
+        },'image/jpeg',0.82);
+      };
+      img.onerror=function(){URL.revokeObjectURL(url);res(f);};
+      img.src=url;
+    });
+  }
+  form.addEventListener('submit',function(e){
+    if(form.dataset.ready){btn.disabled=true;btn.textContent='جاري الرفع... متقفلش الصفحة';return;}
+    e.preventDefault();
+    (async function(){
+      try{
+        var inputs=Array.prototype.slice.call(form.querySelectorAll('input[type=file]'));
+        var hasBig=false;
+        for(var i=0;i<inputs.length;i++){
+          var inp=inputs[i];
+          if(!inp.files.length)continue;
+          var f=inp.files[0];
+          if(/^image\//.test(f.type)&&f.size>300*1024){
+            hasBig=true;
+            show('جاري ضغط الصور قبل الإرسال...',true);
+            var nf=await compress(f);
+            if(nf!==f){var dt=new DataTransfer();dt.items.add(nf);inp.files=dt.files;}
+          }
+        }
+        var total=0;
+        inputs.forEach(function(inp){if(inp.files.length)total+=inp.files[0].size;});
+        if(total>MAX){
+          show('حجم الملفات '+(total/1048576).toFixed(1)+' ميجا والمسموح 9.5 ميجا إجمالاً. لو عندك PDF كبير، صغّره أو ابعت كل ملف لوحده.');
+          return;
+        }
+        form.dataset.ready='1';
+        btn.click();
+      }catch(err){
+        show('حصلت مشكلة في تجهيز الملفات. جرّب تاني، أو ابعت ملف واحد بس.');
+        btn.disabled=false;btn.innerHTML=btnHTML;
+      }
+    })();
+  });
+})();
+</script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js")</script></body></html>
