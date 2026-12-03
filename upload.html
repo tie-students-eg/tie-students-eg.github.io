@@ -107,7 +107,7 @@ footer{background:var(--navy);color:#b8c7de;text-align:center;padding:22px 16px 
           return;
         }
         form.dataset.ready='1';
-        btn.click();
+        setTimeout(function(){btn.click();},50);
       }catch(err){
         show('حصلت مشكلة في تجهيز الملفات. جرّب تاني، أو ابعت ملف واحد بس.');
         btn.disabled=false;btn.innerHTML=btnHTML;
